@@ -18,10 +18,12 @@ After it, choose the release you would like to build:
 *Joy 1*
 
 By specific release:
+
         $ mv joy-1 kernel ; cd kernel ; git checkout tags/{release} ; cd ..
         $ mv wlan_module_qcom_vsmart wlan ; cd wlan ; git checkout tags/{release} ; cd ..
 
 By specific branch:
+
         $ mv joy-1 kernel ; cd kernel ; git checkout {branch} ; cd ..
         $ mv wlan_module_qcom_vsmart wlan ; cd wlan ; git checkout tags/{branch} ; cd ..
 
