@@ -25,7 +25,7 @@ By specific release:
 By specific branch:
 
         $ mv joy-1-Plus kernel ; cd kernel ; git checkout {branch} ; cd ..
-        $ mv wlan_module_qcom_vsmart wlan ; cd wlan ; git checkout tags/{branch} ; cd ..
+        $ mv wlan_module_qcom_vsmart wlan ; cd wlan ; git checkout {branch} ; cd ..
 
 Download a prebuilt gcc:
 
