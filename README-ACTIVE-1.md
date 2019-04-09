@@ -18,12 +18,14 @@ After it, choose the release you would like to build:
 *Active 1*
 
 By specific release:
+
         $ mv active-1 kernel ; cd kernel ; git checkout tags/{release} ; cd ..
         $ mv wlan_module_qcom_vsmart wlan ; cd wlan ; git checkout tags/{release} ; cd ..
         $ mv qca-wifi-host-cmn_vsmart qca-wifi-host-cmn ; cd qca-wifi-host-cmn ; git checkout tags/{release} ; cd ..
         $ mv fw-api_vsmart fw-api ; cd fw-api ; git checkout tags/{release} ; cd ..
 
 By specific branch:
+
         $ mv active-1 kernel ; cd kernel ; git checkout {branch} ; cd ..
         $ mv wlan_module_qcom_vsmart wlan ; cd wlan ; git checkout {branch} ; cd ..
         $ mv qca-wifi-host-cmn_vsmart qca-wifi-host-cmn ; cd qca-wifi-host-cmn ; git checkout {branch} ; cd ..
